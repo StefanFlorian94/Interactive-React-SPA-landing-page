@@ -12,15 +12,15 @@ export default function HeroSection(): JSX.Element {
   }, []);
 
   return (
-    <div className="flex flex-col justify-center items-center md:flex-row md:justify-center md:items-center min-h-[70vh] gap-6 md:gap-12 px-4">
+    <div className="md:ml-6 sm:flex sm:justify-center sm:items-center min-h-[70vh] gap-6 md:gap-12">
       {/* BOOK IMAGE */}
-      <div className="flex-shrink-0">
+      <div className="sm:w-280px]  sm:h-auto">
         {loaded ? (
           <MouseParallax strength={36} invert className="w-full h-full">
             <img
               src={bookImg}
               alt="book"
-              className="w-56 [@media(min-width:640px)]:w-72 [@media(min-width:768px)]:w-96 sm:w-96 md:w-[28rem] object-contain rounded-xl"
+              className="mx-auto w-auto object-contain rounded-xl"
             />
           </MouseParallax>
         ) : (
@@ -29,11 +29,24 @@ export default function HeroSection(): JSX.Element {
       </div>
 
       {/* BOOK INFORMATION */}
-      <div className="flex flex-col justify-center w-full max-w-md lg:max-w-lg text-center md:text-left">
+      <div className="sm:w-[400px] md:w-[500px] sm:h-auto">
         {loaded ? (
-          <h1 className="text-3xl sm:text-4xl font-bold">
-            From the Amazon best selling author
-          </h1>
+          <div className="flex flex-col justify-center">
+            <div className="flex items-center justify-start my-2 text-start">
+              <div className="w-12 h-12 bg-yellow-400 rounded-full"></div>
+              <p className="mx-2 text-sm">
+                FROM THE <span className="text-semibold">AMAZON </span>
+                BEST-SELLING AUTHOR
+              </p>
+            </div>
+            <h1 className="text-4xl md:text-[44px] font-extrabold">
+              Generate Product Ideas for Your New Small Business
+            </h1>
+            <p>
+              Learn how to find ideas for your next business, side hustle, or
+              indie startup using 17 highly actionable techniques.
+            </p>
+          </div>
         ) : (
           <Skeleton width="w-full" height="h-14" rounded className="mt-10" />
         )}

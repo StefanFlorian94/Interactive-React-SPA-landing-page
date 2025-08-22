@@ -14,7 +14,7 @@ export default function Header(): JSX.Element {
   }, []);
 
   return (
-    <header className="flex items-center justify-between py-6">
+    <header className="flex items-center justify-between py-6 mx-2 sm:mx-4 md:mx-12">
       {/* LOGO */}
       <div>
         {loaded ? (
