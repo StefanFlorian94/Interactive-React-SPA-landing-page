@@ -7,7 +7,7 @@ function App() {
     <>
       <div>
         <Header />
-        <main className="mx-2 sm:mx-4 md:mx-12">
+        <main className="mx-2">
           <Homepage />
         </main>
         <Footer />

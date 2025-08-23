@@ -1,5 +1,5 @@
 import type { JSX } from "react";
-import HeroSection from "./components/HeroSection";
+import AdminModule from "../admin/AdmineModule";
 
 export default function Homepage(): JSX.Element {
   return (
@@ -7,7 +7,7 @@ export default function Homepage(): JSX.Element {
       <div>
         {/* HERO SECTION */}
         <div>
-          <HeroSection />
+          <AdminModule />
         </div>
       </div>
     </>

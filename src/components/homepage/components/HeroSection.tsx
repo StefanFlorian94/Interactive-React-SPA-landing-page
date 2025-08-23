@@ -2,6 +2,7 @@ import { useEffect, useState, type JSX } from "react";
 import bookImg from "./../../../assets/images/book.png";
 import Skeleton from "../../skeleton/Skeleton";
 import MouseParallax from "../../MouseParallax";
+import { FaStar, FaStarHalfAlt } from "react-icons/fa";
 
 export default function HeroSection(): JSX.Element {
   const [loaded, setLoaded] = useState<boolean>(false);
@@ -14,7 +15,7 @@ export default function HeroSection(): JSX.Element {
   return (
     <div className="md:ml-6 sm:flex sm:justify-center sm:items-center min-h-[70vh] gap-6 md:gap-12">
       {/* BOOK IMAGE */}
-      <div className="sm:w-280px]  sm:h-auto">
+      <div className="sm:w-280px] sm:h-auto">
         {loaded ? (
           <MouseParallax strength={36} invert className="w-full h-full">
             <img
@@ -46,6 +47,25 @@ export default function HeroSection(): JSX.Element {
               Learn how to find ideas for your next business, side hustle, or
               indie startup using 17 highly actionable techniques.
             </p>
+
+            {/* BUY */}
+            <div className="flex items-center justify-start mt-4 gap-2">
+              <div className="p-2 bg-blue-500">
+                <h2 className="text-white font-semibold px-12 py-2">Buy Now</h2>
+              </div>
+
+              <div className="flex items-center justify-start text-yellow-400">
+                <FaStar />
+                <FaStar />
+                <FaStar />
+                <FaStar />
+                <FaStarHalfAlt />
+
+                <div className="mx-2">
+                  <p className="text-sm text-gray-500">60 reviews</p>
+                </div>
+              </div>
+            </div>
           </div>
         ) : (
           <Skeleton width="w-full" height="h-14" rounded className="mt-10" />
